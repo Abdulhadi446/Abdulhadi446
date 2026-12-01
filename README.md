@@ -106,8 +106,8 @@ class Abdulhadi:
   <br/>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Abdulhadi446&show_icons=true&theme=tokyonight&title_color=29ecf3&icon_color=29ecf3&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdulhadi446&layout=compact&langs_count=8&theme=tokyonight&title_color=29ecf3&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats-anuraghazra.vercel.app/api?username=Abdulhadi446&show_icons=true&theme=tokyonight&title_color=29ecf3&icon_color=29ecf3&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" />
+  <img height="180em" src="https://github-readme-stats-anuraghazra.vercel.app/api/top-langs/?username=Abdulhadi446&layout=compact&langs_count=8&theme=tokyonight&title_color=29ecf3&hide_border=true" />
 </div>
 
 <div align="center">
@@ -117,13 +117,7 @@ class Abdulhadi:
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Abdulhadi446&theme=tokyonight&no-frame=true&row=2&column=4&margin-w=15&margin-h=15" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdulhadi446&theme=tokyonight&color=29ecf3&line=29ecf3&point=ffffff&hide_border=true&bg_color=0d1117&area=true" />
+  <img src="https://trophy.ryglcloud.net/?username=Abdulhadi446&theme=tokyonight&no-frame=true&row=2&column=4&margin-w=15&margin-h=15" />
 </div>
 
 </details>
