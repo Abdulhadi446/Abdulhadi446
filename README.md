@@ -106,8 +106,12 @@ class Abdulhadi:
   <br/>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-anuraghazra.vercel.app/api?username=Abdulhadi446&show_icons=true&theme=tokyonight&title_color=29ecf3&icon_color=29ecf3&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" />
-  <img height="180em" src="https://github-readme-stats-anuraghazra.vercel.app/api/top-langs/?username=Abdulhadi446&layout=compact&langs_count=8&theme=tokyonight&title_color=29ecf3&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abdulhadi446&theme=tokyonight" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abdulhadi446&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abdulhadi446&theme=tokyonight" />
 </div>
 
 <div align="center">
